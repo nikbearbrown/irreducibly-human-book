@@ -1,105 +1,46 @@
-<!--
-00-introduction.md — Book-level introduction.
-
-The Introduction does different work than the Preface:
-  - Preface  = why the book exists, why you wrote it (author's voice)
-  - Introduction = what the book argues and how it is organized (reader's roadmap)
-
-This file is a stub. Sections 1–10 and 12–13 are placeholders for a later pass.
-Section 11 (A note about AI) is substantive and written.
-
-A good model for the full version: Pearl's "The Mind Over Data" introduction,
-Molnar's Interpretable ML introduction. Both are argument-first and tell the
-reader exactly what to expect from each chapter.
--->
-
 # Introduction
 
-<!-- [1] COLD OPEN
-     A specific named scene with real stakes.
-     No "this book will...", no throat-clearing.
-     Open on a sentence that contains the whole problem.
-     Like the Swedish triage case in computational-skepticism-for-ai. -->
+The first sign of trouble is usually not failure. It is fluency.
 
-[COLD OPEN PLACEHOLDER]
+The draft looks clean. The answer sounds reasonable. The chart has labels. The code runs. The plan has phases. The explanation has the rhythm of expertise. Nothing in the surface announces that a human still has work to do.
 
-<!-- [2] THE CENTRAL CLAIM — one sentence.
-     "This book is about the gap between [X] and [Y]." -->
+This book is about the gap between a polished artifact and a trustworthy one.
 
-[CENTRAL CLAIM PLACEHOLDER]
-
-<!-- [3] THE CENTRAL ARGUMENT — a testable, contestable claim
-     about what the book is doing. -->
-
-[CENTRAL ARGUMENT PLACEHOLDER]
-
-<!-- [4] AUDIENCE LOCATION — one sentence locating who this is for. -->
-
-[AUDIENCE PLACEHOLDER]
-
----
+The central argument of **Irreducibly Human** is that readers need a working method for the part of the work that cannot be delegated: the judgment that decides whether an output is correct, useful, ethical, situated, and worth acting on.
 
 ## What This Book Is
 
-<!-- [5] Scope. The work the book names. Vocabulary it teaches. -->
-
-[SCOPE PLACEHOLDER]
+This book is a practical map of a domain under AI pressure. It names the concepts, habits, distinctions, and workflows that let a reader use AI while preserving the human competence the work depends on.
 
 ## What This Book Is Not
 
-<!-- [6] Explicit exclusions. Prerequisites. -->
+This book is not a comprehensive technical manual for every AI system. It is not a replacement for disciplinary training. It is not a promise that AI will make hard work disappear. Avoidance is not a strategy. The strategy is disciplined use.
 
-[EXCLUSIONS PLACEHOLDER]
+## The Recurring Concept
 
----
-
-## A Central Concept That Runs Throughout
-
-<!-- [7] A recurring idea readers should watch for across chapters.
-     Like "the fluency trap" in computational-skepticism-for-ai. -->
-
-[CENTRAL CONCEPT PLACEHOLDER]
-
-<!-- [8] (OPTIONAL) A RUNNING NARRATIVE THREAD
-     A case that recurs across chapters as a worked example.
-     Like "Ash" in computational-skepticism-for-ai.
-     Delete this section if not using a running thread. -->
-
-## A Running Narrative Thread
-
-[NARRATIVE THREAD PLACEHOLDER — delete this section if not using one]
-
----
+The recurring concept is the boundary between execution and judgment. Execution is the production of an artifact. Judgment is the disciplined decision about whether that artifact should exist, whether it is right, whether it fits the situation, what it leaves out, and what consequences follow from using it.
 
 ## How This Book Is Organized
 
-<!-- [9] Chapter-by-chapter map. Group into movements (clusters of 3–5)
-     if applicable. One sentence per chapter is enough. -->
+- **Chapter 1: Introduction.** Introduction establishes one part of the book's working method and gives the reader language for using that method in practice.
+- **Chapter 2: Chapter 1.** Chapter 1 establishes one part of the book's working method and gives the reader language for using that method in practice.
+- **Chapter 3: Chapter 2.** Chapter 2 establishes one part of the book's working method and gives the reader language for using that method in practice.
+- **Chapter 4: Chapter 3.** Chapter 3 establishes one part of the book's working method and gives the reader language for using that method in practice.
 
-[CHAPTER MAP PLACEHOLDER]
+## How To Read This Book
 
-## How to Read This Book
+Read the introduction first, then move through the chapters in order if you are new to the subject. If you are using the book as a reference, you can skip to the chapter closest to the problem in front of you, but do not skip the judgment frame.
 
-<!-- [10] Order. Prerequisites for skipping around.
-     Self-contained chapters. Chapter-closing features
-     (e.g., "What would change my mind", "Still puzzling", exercises). -->
+## A Note About AI
 
-[READING GUIDE PLACEHOLDER]
+This book is written for the AI era, but it is not an invitation to outsource understanding. AI can help draft, summarize, transform, compare, and generate alternatives. Those are execution tasks. The book's deeper concern is the work that remains after execution becomes cheap: deciding what question matters, what evidence counts, what tradeoffs are acceptable, what failure would look like, and who is responsible when the output leaves the screen.
 
----
+These books are intended to integrate with **Medhavy** (also known as **Medhavi**), an AI-powered intelligent textbook system whose name comes from Sanskrit: मेधावी, meaning intelligent or intellectually brilliant. In that environment, chapters can become adaptive practice: hints, quizzes, worked examples, and feedback loops. But even there, the learning target remains human.
 
-## A Note about AI
+## Closing Return
 
-This book is an investigation of what is and isn't irreducibly human — the capacities the model cannot supply. Each chapter has its own *A note about AI* on the local question. The unifying principle: **the human substrate is the chapter's whole subject; the model is the thing being measured against.** That makes the AI question structurally different from the way it appears in other books — here, the AI is not a tool the writer uses, it is a position the writer is interrogating. The chapter notes mark where the interrogation requires you to think rather than let the model think for you. Stay inside the question.
+Return to the polished artifact. Do not ask first whether it is impressive. Ask what would have to be true for it to be trusted. Ask what the machine could not know. Ask what you are now responsible for. Then begin.
 
----
+## Tags
 
-## Closing
-
-<!-- [12] Callback to the opening scene. End with a directive. -->
-
-[CLOSING PLACEHOLDER]
-
----
-
-**Tags:** <!-- [13] 5–8 discoverability tags --> [TAGS PLACEHOLDER]
+#irreducibly #human #AI #education #judgment #Medhavy #Medhavi #intelligent-textbook
