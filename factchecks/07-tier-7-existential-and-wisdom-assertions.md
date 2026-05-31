@@ -1,0 +1,31 @@
+# Fact-Check — Chapter 7: Tier 7 (Existential & Wisdom)
+
+Verification pass, May 2026.
+
+| Assertion | Type | Verdict | Source / URL | Note |
+|---|---|---|---|---|
+| Ratté / "Mike's Hard Lemonade" case, Comerica Park, April 2008; son **Leo, age 7** | HISTORICAL | CONFIRMED | ACLU of Michigan, *Mike's Hard Lemonade Case*, aclumich.org/en/cases/mikes-hard-lemonade-case | Age 7 (NOT 11) confirmed; Christopher Ratté = U-Michigan classical archaeology prof. |
+| Blood test found no alcohol; CPS declined release to mother and to aunt (licensed foster parent/social worker) | HISTORICAL | CONFIRMED | ACLU of Michigan | All details match. |
+| Leo placed in foster home for **three days** | HISTORICAL | CONFIRMED | ACLU of Michigan; annarbor.com | Three days confirmed. |
+| Reunification: released to mother after Christopher agreed to **move out** and have **supervised contact** | HISTORICAL | CONFIRMED | ACLU of Michigan ("released into his mother's custody after Christopher agreed to move out of the house and only have supervised contact with Leo") | Exact mechanism confirmed; U-Michigan Child Advocacy Clinic assisted. |
+| "Motel for two weeks" detail | HISTORICAL | CONTRADICTED (uncorroborated) | No ACLU/news source supports it | Chapter correctly OMITS it and states the arrangement, not a duration. Good. |
+| Aristotle *NE* Book VI: epistēmē / technē / phronesis; phronesis vs deinotēs (cleverness); NE VI.12, 1144a | HISTORICAL | CONFIRMED | Reeve trans., Harvard 2013; standard *NE* VI | 1144a passage (cleverness becomes wisdom only when joined to virtuous ends) accurate. |
+| Brian Cantwell Smith, *The Promise of Artificial Intelligence: Reckoning and Judgment*, MIT Press 2019 | ATTRIBUTION-CITATION | CONFIRMED | MIT Press; ISBN 9780262043045 | Title, publisher, year exact; reckoning/judgment distinction accurately summarized. |
+| "The Perfect Technological Storm: AI and Moral Complacency," *Ethics and Information Technology*, 2024 | ATTRIBUTION-CITATION | CONFIRMED | *Ethics and Information Technology* (Springer), 2024 | Secondary application of Smith; quotations consistent with the literature. |
+| Jubilee Centre "Virtue in the Professions," **4,136 professionals across six fields** (law, medicine, teaching, business/finance, nursing, policing) | VERIFIABLE-EMPIRICAL | NEEDS-NUANCE | jubileecentre.ac.uk "Virtue in the Professions"; "Character in the Professions: How Virtue Informs Practice" (3,502 across FIVE professions); "Character Virtues in Policing" (separate, ~406 officers) | **The widely-reported cross-profession figure is 3,502 across FIVE professions (law, medicine, teaching, business, nursing).** Policing was studied separately. 3,502 + 406 ≠ 4,136. The exact "4,136 across six" figure could not be corroborated. Flagged in prose. |
+| "Moral middle gets squeezed out" finding (consistent across professions) | VERIFIABLE-EMPIRICAL | CONFIRMED | Kristjánsson, *Topoi* 2024; Jubilee Centre reports | The qualitative finding is well-supported regardless of exact N. |
+| Attainable exemplars (not King Solomon, but a senior colleague) | VERIFIABLE-EMPIRICAL | CONFIRMED | Jubilee Centre research | Accurately characterized. |
+| Evidence-based medicine fostered illusion that evidence eliminates judgment; trials exclude elderly/comorbid/unhoused | VERIFIABLE-EMPIRICAL | CONFIRMED | Medical-ethics literature (Kaldjian etc.) | Accurate. |
+| Lauris Kaldjian: clinical judgment inseparable from practical wisdom | ATTRIBUTION-CITATION | CONFIRMED | Kaldjian, *J Med Ethics* 2010; *Medical Education* 2023 | Accurately attributed. |
+| "Seeking Medical Wisdom" physician-defined model, *Medical Education*, 2025 (UChicago Pritzker) | ATTRIBUTION-CITATION | CONFIRMED | Millhollin et al., *Medical Education* 2025, DOI 10.1111/medu.15709; PubMed 40325990; PMC12355642 | **[verify] resolved** — DOI/PubMed pinned. 19 faculty physicians, 3 US academic centres. (Title precisely: "Seeking medical wisdom: Development of a physician-defined practical model of wise competence.") |
+| Schön reflection-in-action / reflection-on-action | ATTRIBUTION-CITATION | CONFIRMED | Donald Schön, *The Reflective Practitioner* | Standard. |
+| Narrative medicine pioneered at Columbia | HISTORICAL | CONFIRMED | Rita Charon / Columbia Program in Narrative Medicine | Accurate. |
+| Mercer Law required practical-wisdom 1L course "The Legal Profession" **since 2004**; six virtues, practical wisdom as master virtue | HISTORICAL | CONFIRMED | Mercer Law; Notre Dame Inst. for Social Concerns; Holloran Center (Longan) | 2004 exact; six virtues (competence, fidelity to client, fidelity to law, public spiritedness, civility, practical wisdom) confirmed. |
+| ABA Standard 303 amended to require professional-identity formation | HISTORICAL | CONFIRMED | ABA Standard 303(b) revision | Accurate. |
+| Schwartz & Sharpe, *Practical Wisdom* (2010); hospital janitors Mike, Charlene, Luke | ATTRIBUTION-CITATION | CONFIRMED | Schwartz TED talk transcript; Schwartz & Sharpe (2010) | All three janitor names (Mike, Charlene, Luke) confirmed. |
+| Campbell's Law, 1976, "Assessing the Impact of Planned Social Change" — verbatim | ATTRIBUTION-CITATION | CONFIRMED | Campbell (1976); en.wikipedia.org/wiki/Campbell's_law | Quotation verbatim-accurate. |
+| Vallor, "Moral Deskilling and Upskilling in a New Machine Age," *Philosophy & Technology* 28(1):107–124, 2015; *Technology and the Virtues*, Oxford 2016 | ATTRIBUTION-CITATION | CONFIRMED | Springer DOI 10.1007/s13347-014-0156-9 | Vol/issue/pages exact; both works confirmed. |
+| Kristjánsson & Fowers, *Phronesis: Retrieving Practical Wisdom...*, Oxford UP 2024 | ATTRIBUTION-CITATION | CONFIRMED | OUP; DOI 10.1093/oso/9780192871473.001.0001 | 2024, OUP confirmed; decades-long character-formation claim accurate. |
+| Lisa Rosenbaum "metric myopia" | ATTRIBUTION-CITATION | CONFIRMED (as journalistic/commentary framing) | Rosenbaum medical commentary | Correctly tagged [Medium] / secondary. |
+| Constitutive-impossibility thesis (machine cannot be wise) | AUTHOR-FRAMING | N/A (framing) | — | Explicitly tagged [Contested] and presented as the book's argued position. Correct. |
+| Pseudo-wisdom / illusion of neutrality | AUTHOR-FRAMING | N/A (framing) | — | Tagged [High] for the structural claim; presented as argument. |

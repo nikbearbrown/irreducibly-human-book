@@ -1,0 +1,11 @@
+date,book,chapter_slug,word_count,sources_section,wayback_figure,fact_check
+2026-05-31,irreducibly-human-book,00-introduction,2669,yes,David Hume (1739),clean
+2026-05-31,irreducibly-human-book,01-tier-1-pattern-and-association,3532,yes,Frank Rosenblatt (1958),confirmed; EEG preprint caveated; malpractice tense fixed
+2026-05-31,irreducibly-human-book,02-tier-2-embodied-and-sensorimotor,3581,yes,Hans Moravec (1988),confirmed; latency reframed; haptic figures qualified
+2026-05-31,irreducibly-human-book,03-tier-3-social-and-personal,3495,yes,Jean Baudrillard (1981),confirmed; Turing persona caveat; Fang correlational
+2026-05-31,irreducibly-human-book,04-tier-4-metacognitive-and-supervisory,3825,yes,John Flavell (1979),confirmed; CMU not MIT; two legal studies
+2026-05-31,irreducibly-human-book,05-tier-5-causal-and-counterfactual,4033,yes,Judea Pearl (2000/2018),confirmed; unverified numbers omitted; EHJ/Frontiers pinned
+2026-05-31,irreducibly-human-book,06-tier-6-collective-and-distributed,3549,yes,Friedrich Hayek (1945),confirmed; Woolley coefficients verified; Navajas venue fixed
+2026-05-31,irreducibly-human-book,07-tier-7-existential-and-wisdom,4465,yes,Aristotle (NE Book VI),confirmed; Ratté age 7; Smith primary; Jubilee N softened
+2026-05-31,irreducibly-human-book,08-conclusion,2524,yes,Norbert Wiener (1950),confirmed; quote "even" fixed; Skinner/God&Golem separated
+2026-05-31,irreducibly-human-book,99-back-matter,508,no,—,bio confirmed; EIN/founding author-supplied; companion list to reconcile
