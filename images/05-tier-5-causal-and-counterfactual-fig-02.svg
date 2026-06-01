@@ -1,0 +1,51 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="34" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">Prediction is not identification</text>
+  <text x="24" y="52" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">HIGH PREDICTIVE ACCURACY ≠ CAUSAL-STRUCTURE RECOVERY</text>
+
+  <!-- axes -->
+  <line x1="120" y1="90" x2="120" y2="350" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="120" y1="350" x2="640" y2="350" stroke="#2a1a0e" stroke-width="1"/>
+
+  <!-- y ticks 0-100 -->
+  <text x="112" y="354" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454">0</text>
+  <line x1="116" y1="350" x2="120" y2="350" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="112" y="290" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454">25</text>
+  <line x1="116" y1="286" x2="120" y2="286" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="112" y="226" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454">50</text>
+  <line x1="116" y1="222" x2="120" y2="222" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="112" y="162" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454">75</text>
+  <line x1="116" y1="158" x2="120" y2="158" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="112" y="98" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454">100</text>
+  <line x1="116" y1="94" x2="120" y2="94" stroke="#2a1a0e" stroke-width="1"/>
+
+  <text x="40" y="220" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" transform="rotate(-90 40 220)">score (0–100)</text>
+
+  <!-- Bar 1: predictive accuracy ~94 -> 350 - 94*2.56 = 109.4 -->
+  <rect x="200" y="109" width="130" height="241" fill="#6B3520"/>
+  <text x="265" y="100" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="15" fill="#2a1a0e">94</text>
+  <text x="265" y="368" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">PREDICTIVE</text>
+  <text x="265" y="382" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">ACCURACY</text>
+
+  <!-- Bar 2: causal recovery F1 ~29 (RED, the lacked capacity) -> 350 - 29*2.56 = 275.7 -->
+  <rect x="420" y="276" width="130" height="74" fill="#C8102E"/>
+  <text x="485" y="268" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="15" fill="#C8102E">29</text>
+  <text x="485" y="368" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">CAUSAL-STRUCTURE</text>
+  <text x="485" y="382" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">RECOVERY (F1)</text>
+
+  <!-- random baseline line at ~20 -> 350 - 20*2.56 = 298.8 -->
+  <line x1="400" y1="299" x2="570" y2="299" stroke="#2a1a0e" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="572" y="303" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">RANDOM ≈ 20</text>
+
+  <!-- the gap annotation -->
+  <line x1="355" y1="115" x2="355" y2="272" stroke="#545454" stroke-width="1"/>
+  <text x="362" y="195" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#545454" font-style="italic">the gap</text>
+  <text x="362" y="211" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#545454" font-style="italic">no accuracy</text>
+  <text x="362" y="227" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#545454" font-style="italic">crosses</text>
+
+  <text x="24" y="408" font-family="EB Garamond, Georgia, serif" font-size="11" fill="#545454" font-style="italic">Illustrative: 94% held-out readmission accuracy; GPT-4 Corr2Cause F1 = 29.08 vs random ≈ 20.</text>
+</svg>

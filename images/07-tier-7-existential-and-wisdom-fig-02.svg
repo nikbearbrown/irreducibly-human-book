@@ -1,0 +1,42 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="34" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">Cleverness serves any end; wisdom needs habituation</text>
+  <text x="24" y="52" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">ARISTOTLE NE VI.12, 1144a · DEINOTĒS → (HABITUATION) → PHRONESIS</text>
+
+  <!-- deinotes node -->
+  <rect x="40" y="170" width="170" height="80" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="125" y="200" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="16" fill="#2a1a0e">deinotēs</text>
+  <text x="125" y="220" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#6B3520">cleverness —</text>
+  <text x="125" y="236" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#6B3520">morally blind</text>
+  <text x="125" y="270" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">THE MACHINE IS HERE</text>
+  <text x="125" y="284" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="11" fill="#545454" font-style="italic">no character to form</text>
+
+  <!-- branch up: any end (without habituation) -->
+  <line x1="210" y1="195" x2="300" y2="120" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="305" y="92" width="160" height="30" fill="#FFFFFF" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="385" y="112" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">a good end</text>
+  <line x1="210" y1="225" x2="300" y2="300" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="305" y="288" width="160" height="30" fill="#FFFFFF" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="385" y="308" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">a corrupt end</text>
+  <text x="305" y="345" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#545454" font-style="italic">cleverness alone hits any target whatever</text>
+
+  <!-- the habituation gate (RED accent) -->
+  <line x1="210" y1="210" x2="300" y2="210" stroke="#2a1a0e" stroke-width="1"/>
+  <rect x="300" y="180" width="120" height="60" fill="#C8102E"/>
+  <text x="360" y="206" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#FFFFFF">moral</text>
+  <text x="360" y="224" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#FFFFFF">habituation</text>
+  <text x="360" y="258" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E">THE GATE A MACHINE CANNOT PASS</text>
+
+  <!-- through gate to phronesis -->
+  <line x1="420" y1="210" x2="510" y2="210" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="515" y="170" width="160" height="80" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="595" y="200" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="16" fill="#2a1a0e">phronesis</text>
+  <text x="595" y="220" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#6B3520">practical wisdom —</text>
+  <text x="595" y="236" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#6B3520">cleverness + good ends</text>
+
+  <text x="24" y="404" font-family="EB Garamond, Georgia, serif" font-size="11" fill="#545454" font-style="italic">Cleverness becomes wisdom only when joined to good ends through habituation — a self forms across a life. (Machine placement: the book's claim.)</text>
+</svg>

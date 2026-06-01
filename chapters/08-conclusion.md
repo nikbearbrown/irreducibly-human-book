@@ -18,6 +18,10 @@ Then the three rungs where the machine cannot go. At **Tier 5**, causal and coun
 
 Read the ladder from bottom to top and the book's central claim is simply its shape: **human cognitive value in the age of the machine is not uniform. It is tiered.** And the tiers ascend, unmistakably, toward the capacities that require a self the machine does not have.
 
+![An ascending seven-step staircase, each step carrying a tier's one-line verdict, banded into deprioritize, supervise and protect, with a red recursive arrow folding from the top tier back down to mark that the audit itself is built from the high-tier capacities.](images/08-conclusion-fig-01.png)
+
+*Figure C.1 — The seven-tier ascent retraced, with the recursive capstone (red): the capacity to know which tier you are in is itself one of the high-tier capacities the ladder names.*
+
 ## The recursive capstone
 
 Here is where the ladder folds shut, and it is the book's signature move, so I will state it without hedging.

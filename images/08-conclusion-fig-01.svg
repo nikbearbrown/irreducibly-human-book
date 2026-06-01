@@ -1,0 +1,59 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+    <marker id="arrowred" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#C8102E"/></marker>
+  </defs>
+
+  <text x="24" y="34" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">The ascent retraced, folded shut at the top</text>
+  <text x="24" y="52" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">DEPRIORITIZE → SUPERVISE → PROTECT · THE AUDIT IS THE HIGH-TIER SKILL</text>
+
+  <!-- band labels at right -->
+  <text x="676" y="350" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">DEPRIORITIZE</text>
+  <text x="676" y="248" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">SUPERVISE</text>
+  <text x="676" y="120" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">PROTECT</text>
+
+  <!-- 7 ascending steps. x increases, y decreases. each step a soft-fill box -->
+  <!-- Tier 1 -->
+  <rect x="60" y="356" width="170" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="68" y="373" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T1 yes, better than you</text>
+  <!-- Tier 2 -->
+  <rect x="110" y="322" width="180" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="118" y="339" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T2 no — boundary is physical</text>
+  <!-- Tier 3 -->
+  <rect x="160" y="288" width="180" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="168" y="305" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T3 counterfeit, not the thing</text>
+  <!-- Tier 4 -->
+  <rect x="210" y="254" width="200" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="218" y="271" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T4 cannot supply this of itself</text>
+  <!-- Tier 5 -->
+  <rect x="260" y="186" width="210" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="268" y="203" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T5 prediction ≠ identification</text>
+  <!-- Tier 6 -->
+  <rect x="310" y="152" width="210" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="318" y="169" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T6 compression ≠ deliberation</text>
+  <!-- Tier 7 -->
+  <rect x="360" y="84" width="200" height="26" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="368" y="101" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e">T7 reckoning ≠ judgment</text>
+
+  <!-- ascent connectors -->
+  <line x1="195" y1="356" x2="200" y2="348" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="245" y1="322" x2="250" y2="314" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="295" y1="288" x2="300" y2="280" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="345" y1="254" x2="350" y2="212" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="405" y1="186" x2="410" y2="178" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="455" y1="152" x2="460" y2="110" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- band dividers -->
+  <line x1="40" y1="300" x2="676" y2="300" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="40" y1="135" x2="676" y2="135" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <!-- recursive capstone arrow (RED accent): folds from top tier back down to the audit -->
+  <path d="M 460 84 C 600 60, 620 230, 470 270" fill="none" stroke="#C8102E" stroke-width="2" marker-end="url(#arrowred)"/>
+  <text x="600" y="170" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E" font-style="italic">the audit —</text>
+  <text x="600" y="186" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E" font-style="italic">knowing which</text>
+  <text x="600" y="202" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E" font-style="italic">tier you are in —</text>
+  <text x="600" y="218" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E" font-style="italic">is built from T4/5/7</text>
+
+  <text x="24" y="408" font-family="EB Garamond, Georgia, serif" font-size="11" fill="#545454" font-style="italic">Curriculum inversion: deprioritize the machine-like work on purpose; cultivate the irreducible. The capacity to apply the taxonomy is one it names.</text>
+</svg>

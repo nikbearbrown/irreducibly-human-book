@@ -1,0 +1,50 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">The Digitize / Meaning Gap</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">MOTION CAPTURE RECORDS THE SHADOW OF A SKILL — NOT THE SKILL</text>
+
+  <!-- column headers -->
+  <text x="190" y="86" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#2a1a0e" text-anchor="middle">AI can digitize</text>
+  <text x="510" y="86" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#C8102E" text-anchor="middle">Stays in the body</text>
+
+  <!-- the central fault line (RED) -->
+  <line x1="350" y1="72" x2="350" y2="392" stroke="#C8102E" stroke-width="2.5"/>
+  <text x="350" y="408" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E" text-anchor="middle">THE FAULT LINE</text>
+
+  <!-- rows -->
+  <!-- row 1 -->
+  <text x="40" y="118" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Joint angles</text>
+  <text x="660" y="118" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Felt effort</text>
+  <line x1="40" y1="128" x2="660" y2="128" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- row 2 -->
+  <text x="40" y="152" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Motion trajectories</text>
+  <text x="660" y="152" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Confidence &amp; hesitation</text>
+  <line x1="40" y1="162" x2="660" y2="162" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- row 3 -->
+  <text x="40" y="186" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Error frequency</text>
+  <text x="660" y="186" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Why the error happened</text>
+  <line x1="40" y1="196" x2="660" y2="196" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- row 4 -->
+  <text x="40" y="220" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Timing</text>
+  <text x="660" y="220" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Rhythm, flow, intention</text>
+  <line x1="40" y1="230" x2="660" y2="230" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- row 5 -->
+  <text x="40" y="254" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Force estimates</text>
+  <text x="660" y="254" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Tissue feel, tool feel</text>
+  <line x1="40" y1="264" x2="660" y2="264" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- row 6 -->
+  <text x="40" y="288" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Video patterns</text>
+  <text x="660" y="288" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Contextual judgment</text>
+  <line x1="40" y1="298" x2="660" y2="298" stroke="#D4D4D4" stroke-width="1"/>
+  <!-- row 7 -->
+  <text x="40" y="322" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Performance metrics</text>
+  <text x="660" y="322" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="end">Identity &amp; responsibility</text>
+
+  <!-- footers -->
+  <text x="190" y="362" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" text-anchor="middle">THE MEASURABLE SHADOW</text>
+  <text x="510" y="362" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E" text-anchor="middle">THE SKILL ITSELF</text>
+</svg>

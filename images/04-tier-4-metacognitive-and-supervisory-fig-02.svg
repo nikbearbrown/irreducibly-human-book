@@ -1,0 +1,36 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">The Volume Trap</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">GENERATION SCALES — VERIFICATION DOES NOT</text>
+
+  <!-- axes -->
+  <line x1="80" y1="360" x2="650" y2="360" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="80" y1="80" x2="80" y2="360" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="365" y="394" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Adoption of AI generation  →</text>
+  <text x="44" y="240" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" transform="rotate(-90 44 240)">Volume per unit time</text>
+
+  <!-- Generation rate: climbs steeply -->
+  <path d="M 80 330 C 200 300, 320 220, 440 150 C 520 104, 580 92, 630 88" fill="none" stroke="#6B3520" stroke-width="2"/>
+  <text x="450" y="138" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#6B3520">Generation</text>
+  <text x="450" y="154" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">10× OUTPUT — MACHINE (TYPE 1)</text>
+
+  <!-- Verification rate: flat-bounded -->
+  <path d="M 80 332 C 250 325, 430 322, 630 320" fill="none" stroke="#2a1a0e" stroke-width="2"/>
+  <text x="430" y="342" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Human verification</text>
+  <text x="430" y="356" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">BOUNDED — HUMAN (TYPE 2)</text>
+
+  <!-- the unverified-output gap (RED) — wedge between the two curves on the right -->
+  <path d="M 440 150 C 520 104, 580 92, 630 88 L 630 320 C 430 322, 250 325, 80 332 L 80 330 C 200 300, 320 220, 440 150 Z" fill="#F5EFE8" opacity="0.5"/>
+  <line x1="620" y1="88" x2="620" y2="320" stroke="#C8102E" stroke-width="2"/>
+  <line x1="615" y1="88" x2="625" y2="88" stroke="#C8102E" stroke-width="2"/>
+  <line x1="615" y1="320" x2="625" y2="320" stroke="#C8102E" stroke-width="2"/>
+  <text x="548" y="220" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#C8102E" text-anchor="middle">Unverified</text>
+  <text x="548" y="236" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#C8102E" text-anchor="middle">output</text>
+  <text x="548" y="252" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E" text-anchor="middle">TYPE 2 BURDEN</text>
+
+  <text x="80" y="412" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">VERIFICATION RATE FALLS WHILE ERROR RATE HOLDS — THE TYPE 2 TASK FALLS ENTIRELY ON THE HUMAN</text>
+</svg>

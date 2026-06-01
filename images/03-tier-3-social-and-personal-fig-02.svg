@@ -1,0 +1,49 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">Simulacrum vs. Genuine</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">FIVE ABSENCES SCALE CANNOT CLOSE — THEY ARE NOT SHORTFALLS</text>
+
+  <!-- column headers -->
+  <text x="40" y="90" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Requirement</text>
+  <text x="430" y="90" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="middle">Genuine</text>
+  <text x="600" y="90" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#C8102E" text-anchor="middle">Simulacrum</text>
+  <line x1="40" y1="98" x2="660" y2="98" stroke="#2a1a0e" stroke-width="1"/>
+
+  <!-- rows: present (filled brown dot) vs absent (open red ring) -->
+  <!-- row 1 -->
+  <text x="40" y="138" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Mutuality (bidirectional stake)</text>
+  <circle cx="430" cy="133" r="7" fill="#6B3520"/>
+  <circle cx="600" cy="133" r="7" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+  <!-- row 2 -->
+  <text x="40" y="180" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Accountability for outcomes</text>
+  <circle cx="430" cy="175" r="7" fill="#6B3520"/>
+  <circle cx="600" cy="175" r="7" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+  <!-- row 3 -->
+  <text x="40" y="222" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Embodied attunement</text>
+  <circle cx="430" cy="217" r="7" fill="#6B3520"/>
+  <circle cx="600" cy="217" r="7" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+  <!-- row 4 -->
+  <text x="40" y="264" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Real stakes / exposure</text>
+  <circle cx="430" cy="259" r="7" fill="#6B3520"/>
+  <circle cx="600" cy="259" r="7" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+  <!-- row 5 -->
+  <text x="40" y="306" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">Rupture &amp; repair over time</text>
+  <circle cx="430" cy="301" r="7" fill="#6B3520"/>
+  <circle cx="600" cy="301" r="7" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+
+  <line x1="40" y1="328" x2="660" y2="328" stroke="#2a1a0e" stroke-width="1"/>
+
+  <!-- legend -->
+  <circle cx="430" cy="352" r="6" fill="#6B3520"/>
+  <text x="444" y="356" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">PRESENT</text>
+  <circle cx="540" cy="352" r="6" fill="#FFFFFF" stroke="#C8102E" stroke-width="2"/>
+  <text x="554" y="356" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E">ABSENT</text>
+
+  <text x="40" y="356" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#C8102E">The missing second person</text>
+
+  <text x="40" y="392" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">THE PERFORMANCE IS REAL — THAT IS THE TRAP. THE QUESTION IS WHETHER THE SIMULACRUM IS THE THING.</text>
+</svg>

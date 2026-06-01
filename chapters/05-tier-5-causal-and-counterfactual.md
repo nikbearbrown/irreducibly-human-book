@@ -14,11 +14,19 @@ Nothing in the model broke. It captured every correlation in the training data f
 
 This is the cleanest possible illustration of the chapter's claim, and it is worth stating plainly before any formal apparatus arrives: **capturing every correlation in a system is not the same as understanding a single cause within it.** A model can be a near-perfect predictor and a near-total stranger to the mechanism. Prediction is association. Acting on a prediction is intervention. The gap between them is the territory of Tier 5, and it is a gap no amount of predictive accuracy crosses on its own.
 
+![Paired bars contrasting high predictive accuracy with low causal-structure recovery, the low red bar barely above a dashed random baseline, illustrating the prediction-identification dissociation.](images/05-tier-5-causal-and-counterfactual-fig-02.png)
+
+*Figure 5.2 — A model can be near-perfect at prediction and near-chance at recovering causal structure: the gap no accuracy crosses.*
+
 ---
 
 ## Pearl's ladder, and the rung the machine lives on
 
 The structure underneath all of this was systematized by Judea Pearl in *Causality* (2000) and given its popular statement in *The Book of Why* (2018) [High]. Pearl's ladder of causation has three rungs, and the distance between them is the whole subject.
+
+![A three-step ascending ladder labelled association/seeing, intervention/doing, counterfactual/imagining, with a red marker pinning the machine to the lowest rung and a dashed Causal Hierarchy Theorem barrier above it.](images/05-tier-5-causal-and-counterfactual-fig-01.png)
+
+*Figure 5.1 — Pearl's three rungs; the machine is pinned to rung one, and no quantity of rung-one data climbs to the next.*
 
 The first rung is **association**: *what is correlated with what?* This is the rung of seeing. It answers questions of the form "if I observe X, what should I expect about Y?" — the readmission model's entire world. The second rung is **intervention**: *what happens if I do X?* This is the rung of doing, and it is categorically different, because doing X is not the same as observing X. Patients who are observed to take a drug differ from patients who are made to take a drug; the act of intervening severs the web of reasons people had for taking it in the first place. The third rung is **counterfactual**: *what would have happened to this patient had we done Y instead?* This is the rung of imagining — reasoning about a world that did not occur, for a specific case, holding everything else fixed.
 

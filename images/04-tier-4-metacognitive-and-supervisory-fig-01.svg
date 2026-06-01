@@ -1,0 +1,38 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">The Confidence Inversion</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">MOST CONFIDENT EXACTLY WHERE IT IS LEAST ACCURATE</text>
+
+  <!-- axes -->
+  <line x1="80" y1="360" x2="650" y2="360" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="80" y1="80" x2="80" y2="360" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="365" y="394" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Query leaves well-covered ground  →</text>
+  <text x="44" y="248" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" transform="rotate(-90 44 248)">Confidence / accuracy</text>
+
+  <!-- Accuracy line: falls -->
+  <path d="M 80 110 C 200 120, 340 200, 470 280 C 540 322, 590 340, 630 348" fill="none" stroke="#6B3520" stroke-width="2"/>
+  <text x="120" y="100" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#6B3520">Accuracy</text>
+  <text x="120" y="116" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">FALLS OFF-DISTRIBUTION</text>
+
+  <!-- Machine confidence: flat-high (RED) -->
+  <path d="M 80 130 C 250 124, 430 122, 630 120" fill="none" stroke="#C8102E" stroke-width="2.5"/>
+  <text x="430" y="112" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#C8102E">Machine confidence</text>
+  <text x="430" y="128" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E">DOES NOT LOWER</text>
+
+  <!-- the widening danger wedge (shade between the two near right) -->
+  <path d="M 470 280 C 540 322, 590 340, 630 348 L 630 120 C 430 122, 250 124, 80 130 L 80 110 C 200 120, 340 200, 470 280 Z" fill="#F5EFE8" opacity="0.55"/>
+
+  <!-- danger zone label -->
+  <text x="540" y="240" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E" text-anchor="middle">DANGER</text>
+  <text x="540" y="252" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E" text-anchor="middle">WEDGE</text>
+
+  <!-- human comparison: confidence tracks accuracy down -->
+  <path d="M 80 132 C 220 150, 360 230, 520 300 C 580 326, 610 340, 630 346" fill="none" stroke="#545454" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="200" y="200" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" transform="rotate(22 200 200)">HUMAN: CONFIDENCE TRACKS ACCURACY</text>
+
+  <text x="80" y="412" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">THE SIGNAL HUMANS USE TO TRIGGER VERIFICATION IS INVERTED — CARNEGIE MELLON, 2025</text>
+</svg>

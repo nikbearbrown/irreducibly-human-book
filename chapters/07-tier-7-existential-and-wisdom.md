@@ -24,6 +24,10 @@ Aristotle drew the distinction with care in Book VI of the *Nicomachean Ethics*,
 
 Hold that distinction in your hand, because it is the hinge of the entire argument about machines. A modern AI system is *superhumanly clever*. It identifies efficient means to specified ends at a speed and scale no person can match. It is *deinotēs* made of silicon. And it has undergone no moral habituation — could undergo none — because it has no character to form, no life in which to form it, no community to be answerable to, and nothing of its own at stake in the outcome. By Aristotle's own definition, what such a system produces is always cleverness and never wisdom, and the gap between them is not a gap that more training data closes. It is the gap Aristotle was pointing at when he said the wise act cannot be reduced to a procedure — which is exactly why no procedure-runner, however clever, can perform it.
 
+![A diagram showing cleverness branching to good or corrupt ends, with a red moral-habituation gate that, once passed, transforms cleverness into practical wisdom, and the machine pinned at cleverness, unable to pass the gate.](images/07-tier-7-existential-and-wisdom-fig-02.png)
+
+*Figure 7.2 — Cleverness hits any target; it becomes wisdom only through moral habituation — the red gate a machine, having no character to form, cannot pass.*
+
 ---
 
 ## The moral middle that training squeezes out
@@ -47,6 +51,10 @@ Two institutions deserve naming because they treat wisdom as primary rather than
 Now to the boundary itself — and here the chapter makes the book's most ambitious claim, which I want to mark plainly as the book's *argued thesis* rather than a settled finding of the field [Contested — framed as the book's position].
 
 The cleanest way into it comes from Brian Cantwell Smith, whose 2019 book *The Promise of Artificial Intelligence: Reckoning and Judgment* gives us the distinction the whole tier turns on [High; MIT Press, 2019]. Smith separates *reckoning* — the sophisticated calculation, pattern-finding, and inference at which machines already exceed us — from *judgment*: the dispassionate, deliberative, ethically committed thought of a being that takes the world to matter and holds itself responsible for getting it right. His argument is unsparing: all current and foreseeable AI, however spectacular its reckoning, is confined to reckoning. It does not judge, and the reasons it does not are not reasons that more compute repairs.
+
+![Two facing panels — reckoning (the machine: calculation, pattern, inference at scale) and judgment (the human: stakes, accountability, standpoint, persistence) — separated by a red dividing line labelled as the boundary more compute does not cross.](images/07-tier-7-existential-and-wisdom-fig-01.png)
+
+*Figure 7.1 — Reckoning and judgment are two distinct operations; the red boundary between them is one more compute does not cross.*
 
 A 2024 paper in *Ethics and Information Technology*, "The Perfect Technological Storm: Artificial Intelligence and Moral Complacency," applies Smith's distinction to the ethical case and sharpens it [High; secondary application of Smith]. AI systems, the authors observe, "engage with data that represents part of the world, and not the world itself." They "cannot make explicit ethical judgments, nor are they generally competent to reasonably justify them." Reckoning identifies patterns in data. Judgment makes explicit ethical commitments that the reasoner can defend, that can be contested by others, and *for which the reasoner bears responsibility.* That last clause is load-bearing. Strip out responsibility and you do not have a weaker form of judgment; you have something that is not judgment at all.
 

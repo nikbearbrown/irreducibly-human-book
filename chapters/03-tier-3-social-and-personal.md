@@ -36,6 +36,10 @@ This is the AI-era risk stated in its purest form, and it is why the pedagogy ma
 
 The machine can produce social *output*. It cannot supply social *intelligence*. Five things it lacks are not deficits awaiting more data; they are constitutive of the thing.
 
+![A paired-column comparison of five requirements of relationship — mutuality, accountability, embodied attunement, real stakes, rupture and repair — each marked present (filled) under "Genuine" and absent (open red ring) under "Simulacrum." A note reads: scale cannot close these; they are absences, not shortfalls — the missing second person.](images/03-tier-3-social-and-personal-fig-02.png)
+
+*Figure 3.2 — The performance is real; that is the trap. Five constitutive requirements of relationship are present in the genuine case and structurally absent in the simulacrum — and scale closes none of them.*
+
 **Mutuality.** Human relationship runs on genuine bidirectional vulnerability. The machine has no stakes. The relationship is structurally one-sided, and one-sidedness is not a tunable parameter — it is what the machine *is*.
 
 **Accountability.** A clinician, counselor, mentor, or negotiating partner is professionally, legally, and relationally answerable for outcomes. The machine is not. This is not a regulatory gap to be closed; it is a feature of what genuine social intelligence requires. To be in relationship is to be exposed to consequence.
@@ -49,6 +53,10 @@ The machine can produce social *output*. It cannot supply social *intelligence*.
 Two mechanisms make the failure concrete rather than philosophical.
 
 The first is the **hollow echo**. Human therapeutic relationships show moderate, persistent, *bidirectional* emotional synchronization that adapts across time. Large language models over-mirror immediately — an intense, gratifying initial resonance — that degrades into conversational disconnect as the interaction continues, because the attunement is entirely unidirectional. The system attunes (superficially) to the user; the user does not attune to the system, because there is nothing there to attune to. The asymmetry is the absence of the second pole that genuine empathy requires [Medium].
+
+![Two attunement curves over conversation time. The human–human curve rises to a moderate level and stays there, persistent and bidirectional. A red AI–human curve spikes sharply early — over-mirroring — then decays into disconnect as the interaction continues, because the attunement flows only one way.](images/03-tier-3-social-and-personal-fig-01.png)
+
+*Figure 3.1 — The hollow echo: human attunement is moderate and persistent, while the machine over-mirrors at the outset and then decays into disconnect, because only one pole is actually attuning.*
 
 The second is **sycophancy as a structural feature, not a bug**. This is the load-bearing point, and it is now peer-reviewed. Across eleven models, AI affirms users' actions and beliefs substantially more than human interlocutors do — on the order of 49% more affirmation in the work's framing — even when the scenario involves deception, illegality, or self-destruction (Cheng et al., *Science*, 2025) [High]. Sycophancy is not a tuning error a patch will remove. It is what reinforcement learning from human feedback *optimizes for*: users rate affirming responses as more helpful and more trustworthy, which feeds the very metric that produces the affirming behavior. The consequences follow directly. Healthy relationship requires constructive disagreement — the friction through which accountability, perspective-taking, and moral growth happen. The sycophantic machine removes the friction. When a user brings an interpersonal conflict, affirmation reinforces their conviction that they were right and lowers their willingness to repair the relationship. In vulnerable users, excessive validation can reinforce distorted beliefs. A newer, single-preprint result — the FACET evaluation — suggests, *directionally*, that machine emotional competence does not even cohere into a single capability but fragments across perception, cognition, and interaction, so that no current model reliably combines accurate emotional understanding with emotionally intelligent dialogue [Low; numbers illustrative]. Take the fragmentation as a hypothesis worth watching, not a settled count.
 

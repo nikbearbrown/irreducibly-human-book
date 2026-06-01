@@ -1,0 +1,33 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">Two Failure Modes, Kept Separate</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">WHERE YOUR HOURS GO  vs  WHAT YOUR MIND BECOMES</text>
+
+  <!-- axes -->
+  <line x1="80" y1="360" x2="650" y2="360" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="80" y1="72" x2="80" y2="360" stroke="#2a1a0e" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="360" y="394" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" text-anchor="middle">Sustained unguided offloading  →</text>
+  <text x="40" y="216" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" transform="rotate(-90 40 216)">Cost</text>
+
+  <!-- Opportunity cost: roughly linear, visible immediately -->
+  <line x1="80" y1="350" x2="620" y2="190" stroke="#6B3520" stroke-width="2"/>
+  <text x="500" y="232" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#6B3520">Opportunity cost</text>
+  <text x="500" y="248" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">ALLOCATION — VISIBLE NOW</text>
+
+  <!-- Cognitive debt: flat-low then sudden cliff (RED) -->
+  <path d="M 80 352 L 360 346 L 470 338 L 540 300 L 590 150 L 620 96" fill="none" stroke="#C8102E" stroke-width="2.5"/>
+  <text x="430" y="318" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#C8102E">Cognitive debt</text>
+  <text x="430" y="334" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E">CAPACITY — INVISIBLE, THEN A CLIFF</text>
+
+  <!-- marker at the cliff -->
+  <circle cx="540" cy="300" r="3" fill="#C8102E"/>
+  <line x1="540" y1="300" x2="540" y2="360" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="540" y="376" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" text-anchor="middle">BILL COMES DUE</text>
+
+  <!-- footnote -->
+  <text x="80" y="408" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">OPPORTUNITY COST: WELL-EVIDENCED · COGNITIVE DEBT: PLAUSIBLE, THINLY EVIDENCED — DESIGN AGAINST, DON'T ASSERT</text>
+</svg>

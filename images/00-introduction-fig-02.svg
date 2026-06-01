@@ -1,0 +1,48 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+    <marker id="arrowred" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#C8102E"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">The Taxonomy Folds Back on Itself</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">PLACING A TASK ON THE LADDER IS ITSELF A HIGH-TIER ACT</text>
+
+  <!-- Node: a task -->
+  <rect x="48" y="170" width="120" height="56" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="108" y="194" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="middle">A task</text>
+  <text x="108" y="210" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" text-anchor="middle">ARRIVES</text>
+
+  <!-- arrow to audit -->
+  <line x1="168" y1="198" x2="262" y2="198" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="215" y="190" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" text-anchor="middle">WHICH TIER?</text>
+
+  <!-- Node: the audit -->
+  <rect x="266" y="158" width="150" height="80" fill="#6B3520"/>
+  <text x="341" y="190" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#FFFFFF" text-anchor="middle">The audit</text>
+  <text x="341" y="208" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">DEPRIORITIZE /</text>
+  <text x="341" y="221" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">SUPERVISE / PROTECT</text>
+
+  <!-- arrow to placement -->
+  <line x1="416" y1="198" x2="512" y2="198" stroke="#2a1a0e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="464" y="190" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" text-anchor="middle">PLACED</text>
+
+  <!-- Node: tier placement -->
+  <rect x="516" y="170" width="150" height="56" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="591" y="194" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" text-anchor="middle">Tier placement</text>
+  <text x="591" y="210" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454" text-anchor="middle">+ ACTION TAKEN</text>
+
+  <!-- RED loop-back: the act of auditing is itself Tier 4/5/7 -->
+  <path d="M 341 158 C 341 86, 341 86, 341 86" fill="none" stroke="#C8102E" stroke-width="2"/>
+  <path d="M 341 156 C 200 110, 200 96, 332 90" fill="none" stroke="#C8102E" stroke-width="2" marker-end="url(#arrowred)"/>
+  <rect x="232" y="64" width="220" height="34" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.5"/>
+  <text x="342" y="79" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E" text-anchor="middle">This judgment is itself</text>
+  <text x="342" y="93" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E" text-anchor="middle">A TIER 4 / 5 / 7 ACT</text>
+
+  <!-- closing note -->
+  <text x="48" y="306" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">The skill the book teaches is, by its own classification, a high-tier human skill —</text>
+  <text x="48" y="324" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">which is exactly why no machine can be handed the job of deciding</text>
+  <text x="48" y="342" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">what to hand to the machine.</text>
+
+  <text x="48" y="380" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">THE LADDER FOLDS BACK ON ITSELF — THE AUDIT SITS NEAR THE TOP</text>
+</svg>

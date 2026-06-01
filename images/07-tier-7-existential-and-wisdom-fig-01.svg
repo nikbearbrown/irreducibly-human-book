@@ -1,0 +1,39 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+
+  <text x="24" y="34" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">Reckoning is not judgment</text>
+  <text x="24" y="52" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">SMITH, 2019 · TWO DISTINCT OPERATIONS, NOT A CONTINUUM</text>
+
+  <!-- left panel: RECKONING -->
+  <rect x="40" y="80" width="290" height="300" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="60" y="108" font-family="'IBM Plex Mono', monospace" font-size="11" letter-spacing="1" fill="#545454">RECKONING — THE MACHINE</text>
+  <text x="60" y="132" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#2a1a0e">Calculation, pattern-finding,</text>
+  <text x="60" y="150" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#2a1a0e">inference at superhuman scale</text>
+  <g font-family="EB Garamond, Georgia, serif" font-size="13" fill="#6B3520">
+    <text x="60" y="190">• marshals precedents</text>
+    <text x="60" y="216">• checks a chain for consistency</text>
+    <text x="60" y="242">• surfaces considerations</text>
+    <text x="60" y="268">• engages data, not the world</text>
+  </g>
+  <text x="60" y="352" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" font-style="italic">Machines already exceed us here.</text>
+
+  <!-- right panel: JUDGMENT -->
+  <rect x="410" y="80" width="290" height="300" fill="#FFFFFF" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="430" y="108" font-family="'IBM Plex Mono', monospace" font-size="11" letter-spacing="1" fill="#545454">JUDGMENT — THE HUMAN</text>
+  <text x="430" y="132" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#2a1a0e">Ethically committed thought by</text>
+  <text x="430" y="150" font-family="EB Garamond, Georgia, serif" font-size="14" fill="#2a1a0e">one who takes the world to matter</text>
+  <g font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e">
+    <text x="430" y="190">• embodied experience of consequence</text>
+    <text x="430" y="216">• a self with something at stake</text>
+    <text x="430" y="242">• moral growth over a life</text>
+    <text x="430" y="268">• asks the unasked question</text>
+    <text x="430" y="294">• accountable to persons over time</text>
+  </g>
+  <text x="430" y="352" font-family="EB Garamond, Georgia, serif" font-size="13" fill="#2a1a0e" font-style="italic">None of these is a quantity that scales.</text>
+
+  <!-- the dividing line / boundary (RED accent) -->
+  <line x1="370" y1="80" x2="370" y2="380" stroke="#C8102E" stroke-width="2"/>
+  <text x="370" y="74" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#C8102E">MORE COMPUTE DOES NOT CROSS THIS</text>
+
+  <text x="24" y="404" font-family="EB Garamond, Georgia, serif" font-size="11" fill="#545454" font-style="italic">Strip out responsibility and you do not have weaker judgment — you have something that is not judgment at all. (The book's argued thesis.)</text>
+</svg>

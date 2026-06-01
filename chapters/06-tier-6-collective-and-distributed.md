@@ -10,6 +10,10 @@ The strategy meeting is on the calendar for Thursday. By the time it convenes, i
 
 Each of the six people in the room has, sometime in the preceding days, opened the same model and asked it more or less the same question: *frame the options for our market-entry decision.* Each got back a competent, balanced, faintly authoritative synthesis. Each read it as a starting point, lightly edited it into a position, and walked in. The meeting feels like deliberation. People speak in turn; objections are raised and met; a consensus forms with reassuring speed. What has actually happened is that six independent minds have been pre-converged on a single statistical average, and the meeting is the ceremony in which they discover they agree.
 
+![Six distinct minds fanning into a single red model node, then fanning out as identical answers arriving at a meeting, with the label that independence collapses at the shared oracle.](images/06-tier-6-collective-and-distributed-fig-01.png)
+
+*Figure 6.1 — Invisible groupthink: when everyone consults the same model first, convergence happens upstream of the room, where no minutes are taken.*
+
 The organization believes it is deliberating. It is confirming a number. The cognitive diversity it spent years hiring for — the contrarian from operations, the skeptic from finance, the outsider with the wrong-shaped résumé — has been quietly neutralized, not in the room but in the days before it, by everyone consulting the same oracle the same way. This is the failure mode this chapter is about, and it has a proposed name: *invisible groupthink* [Low — the label is preprint-stage; the mechanism is well-motivated. Present as hypothesis, not established finding.]. It is invisible precisely because it operates upstream of the meeting, where no minutes are taken.
 
 To see why this is a loss and not merely a tidy efficiency, we have to be clear about what collective intelligence actually is — and what, exactly, the machine is compressing when it hands six people the same answer.
@@ -25,6 +29,10 @@ The classic statement of the conditions is Surowiecki's: **diversity** of perspe
 The most important refinement is empirical and counterintuitive. Navajas and colleagues (*Nature Human Behaviour*, 2018; N = 5,180) found that averaging the consensus judgments of small *deliberating* groups beat aggregating the independent judgments of vast crowds — as few as four small-group consensus choices outperformed the pooled guesses of thousands [High — note the journal is *Nature Human Behaviour*, not *Science*]. Deliberation, done right, improves on raw aggregation. But "done right" means a specific sequence: independent judgment *first*, to generate genuine diversity, then small-group deliberation *second*, to refine it. Reverse the order and you collapse the diversity before it can do any work.
 
 What actually predicts whether a group is intelligent? Here the surprise deepens. Woolley and colleagues (*Science*, 2010) identified a general collective-intelligence factor — a *c*-factor, analogous to individual *g* — that predicts group performance across very different tasks [High]. The finding that should reorganize how we think about teams: **average member IQ barely predicts it.** What predicts it is the *equality of conversational turn-taking* (groups where one voice dominates collapse toward that single voice) and the *social sensitivity* of members (their skill at reading one another) [High — directions and significance robust]. Group cohesion, motivation, and satisfaction were essentially uncorrelated with collective performance.
+
+![A horizontal bar chart ranking predictors of the collective-intelligence factor, with turn-taking equality strongest and average member IQ shown in red as a very weak near-null bar.](images/06-tier-6-collective-and-distributed-fig-02.png)
+
+*Figure 6.2 — Equality of turn-taking and social sensitivity predict the c-factor; average member IQ (red) barely does at all.*
 
 | Predictor | Relationship to *c*-factor | Mechanism |
 |---|---|---|

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="420" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2a1a0e"/></marker>
+  </defs>
+
+  <text x="24" y="32" font-family="EB Garamond, Georgia, serif" font-size="18" fill="#2a1a0e">When Adding the Human Subtracts</text>
+  <text x="24" y="48" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454">IF AI &gt; HUMAN, THEN AI + HUMAN &lt; AI  (NIELSEN, 2025)</text>
+
+  <!-- axes -->
+  <line x1="80" y1="360" x2="640" y2="360" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="80" y1="80" x2="80" y2="360" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="40" y="220" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#2a1a0e" transform="rotate(-90 40 220)">Task accuracy</text>
+
+  <!-- y ticks -->
+  <line x1="76" y1="120" x2="80" y2="120" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="70" y="123" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454" text-anchor="end">HIGH</text>
+  <line x1="76" y1="340" x2="80" y2="340" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="70" y="343" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#545454" text-anchor="end">LOW</text>
+
+  <!-- Human alone bar -->
+  <rect x="140" y="230" width="110" height="130" fill="#F5EFE8" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="195" y="378" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454" text-anchor="middle">HUMAN</text>
+  <text x="195" y="390" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454" text-anchor="middle">ALONE</text>
+
+  <!-- AI alone bar (highest) -->
+  <rect x="300" y="120" width="110" height="240" fill="#6B3520"/>
+  <text x="355" y="378" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454" text-anchor="middle">AI</text>
+  <text x="355" y="390" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454" text-anchor="middle">ALONE</text>
+
+  <!-- AI + Human bar (RED, below AI alone) -->
+  <rect x="460" y="170" width="110" height="190" fill="#C8102E"/>
+  <text x="515" y="378" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454" text-anchor="middle">AI +</text>
+  <text x="515" y="390" font-family="'IBM Plex Mono', monospace" font-size="10" letter-spacing="1" fill="#545454" text-anchor="middle">HUMAN</text>
+
+  <!-- negative-value band marker between AI-alone top (120) and AI+Human top (170) -->
+  <line x1="410" y1="120" x2="600" y2="120" stroke="#2a1a0e" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="600" y1="120" x2="600" y2="170" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="596" y1="120" x2="604" y2="120" stroke="#2a1a0e" stroke-width="1"/>
+  <line x1="596" y1="170" x2="604" y2="170" stroke="#2a1a0e" stroke-width="1"/>
+  <text x="612" y="142" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E">negative-</text>
+  <text x="612" y="157" font-family="EB Garamond, Georgia, serif" font-size="12" fill="#C8102E">value band</text>
+
+  <!-- caveat -->
+  <text x="80" y="412" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1" fill="#545454">HOLDS ONLY WHEN THE HUMAN ADDS NON-COMPLEMENTARY NOISE — NOT A LAW, A CONDITIONAL</text>
+</svg>
