@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560" preserveAspectRatio="xMidYMid meet" shape-rendering="geometricPrecision">
+  <g id="background"><rect x="0" y="0" width="1600" height="2560" fill="#F4EFEB"/></g>
+  <g id="symbol-fragments" transform="rotate(3, 800, 830)">
+    <polygon points="298,192 489,212 480,300 297,289" fill="#111111"/>
+    <polygon points="263,1409 350,1427 347,1500 256,1496" fill="#111111"/>
+    <polygon points="667,421 819,430 807,567 660,555" fill="#111111"/>
+    <polygon points="282,958 376,977 349,1008 270,986" fill="#111111"/>
+    <polygon points="278,599 452,613 433,749 272,739" fill="#111111"/>
+    <polygon points="1102,770 1322,773 1314,889 1087,868" fill="#111111"/>
+    <polygon points="241,234 377,241 372,278 227,275" fill="#111111"/>
+    <polygon points="366,543 502,562 481,620 355,596" fill="#111111"/>
+    <polygon points="298,242 389,257 359,295 283,280" fill="#D32F2F"/>
+  </g>
+  <g id="title-letterforms">
+    <text x="120" y="1510" font-family="Arial Black, Arial, sans-serif" font-size="250" font-weight="900" letter-spacing="0" fill="#111111" textLength="1300" lengthAdjust="spacingAndGlyphs">IRREDUCIBLY</text>
+    <text x="120" y="1768" font-family="Arial Black, Arial, sans-serif" font-size="250" font-weight="900" letter-spacing="0" fill="#D32F2F">HUMAN</text>
+  </g>
+</svg>
